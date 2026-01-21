@@ -1,0 +1,28 @@
+# Electronic Shop – Power BI Dashboard
+
+## Project Overview
+This Power BI dashboard analyzes sales data of an electronic shop
+to understand business performance and customer trends.
+
+## Business Questions Answered
+- What is the total sales and profit?
+- Which products generate the highest revenue?
+- Which categories perform better?
+- Monthly and yearly sales trends
+- Region-wise performance
+
+## Key Visuals
+- KPI Cards (Total Sales, Profit, Quantity)
+- Line chart for sales trend
+- Bar chart for product and category analysis
+- Slicers for Date, Category, Product, Region
+
+## Skills Demonstrated
+- Power BI Desktop
+- Power Query (data cleaning and transformation)
+- DAX measures
+- Data modeling and relationships
+- Interactive reporting
+
+## File Information
+Download the PBIX file and open it using Power BI Desktop.
