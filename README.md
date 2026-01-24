@@ -18,11 +18,11 @@ Profit Rank = RANKX (ALL ( 'Amazon Sales data'[Item Type] ),    [Total_Profit], 
 **Product Analysis**
 <img width="329" height="137" alt="image" src="https://github.com/user-attachments/assets/e8d831e4-de40-4a42-8bfb-5645450c516a" />
 
+**Operational Analysis**
+<img width="118" height="118" alt="image" src="https://github.com/user-attachments/assets/a2aba63a-db02-4c99-a990-b4f2e10f417f" />
 **Ranking**
 <img width="118" height="118" alt="image" src="https://github.com/user-attachments/assets/cd4328c6-27ca-41d3-83fd-6ca943443dab" />
 
-**Operational Analysis**
-<img width="118" height="118" alt="image" src="https://github.com/user-attachments/assets/a2aba63a-db02-4c99-a990-b4f2e10f417f" />
 
 
 
